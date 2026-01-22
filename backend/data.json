@@ -1,0 +1,7 @@
+{
+  "portfolio": [
+    { "asset": "Stocks", "investment": 50000, "current": 60000 },
+    { "asset": "Mutual Funds", "investment": 30000, "current": 32000 },
+    { "asset": "Bonds", "investment": 20000, "current": 19000 }
+  ]
+}
